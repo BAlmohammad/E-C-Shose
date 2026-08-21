@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="task.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+</head>
+<body>
+    <div  onclick="closeCart()" class="shoppingDiv">
+        
+    </div>
+    <div class="myCart">
+        <section class="totalNav">
+            <span>My Cart</span>
+            <span id="total">Total: <span style="color: #FF5B52;">$0.00</span></span>
+        </section>
+        <section class="myProduct">Your cart is empty</section>
+    </div>
+
+    <div class="navbar">
+        <h1 style="color:#292942" >Cozy<sup >&reg</sup></h1>
+        <input type="text" placeholder="Search a Product" class="search">
+        <i class="fa-solid fa-cart-shopping shop" style="color: rgb(63, 62, 62); cursor: pointer;" onclick='openCart()'></i>
+    </div>
+    <div class="parentDiv"></div>
+   
+    <script src="data.js"></script>
+    <script src="task.js"></script>
+</body>
+</html>
