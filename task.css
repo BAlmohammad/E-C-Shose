@@ -30,7 +30,7 @@ div.parentDiv{
     margin: auto;
     height: 90vh;
     display: grid;
-    grid-template-columns: repeat(auto-fill , minmax(200px, 1fr));
+    grid-template-columns: repeat(auto-fill , minmax(200px ,1fr));
  
     grid-gap: 20px;
     
@@ -107,11 +107,12 @@ div.shoppingDiv{
    display: none;
 }
     .myCart{
-       display: none;
-        width:80%;
-        max-width: 500px;
-        height : max-content ;
-        background-color: aliceblue;
+        display: none;
+        border-radius: 5px;
+        width: 100% ;
+        max-width: 650px;
+        max-height : 500px ;
+        background-color: #fff;
         z-index: 200;
         position: absolute;
         top:50% ; 
@@ -119,6 +120,7 @@ div.shoppingDiv{
         transform: translate(-50% , -50%);
         border-radius: 5px;
         box-sizing: border-box;
+        text-align: center;
     
         .totalNav{
             color: #ffffff;
@@ -147,7 +149,24 @@ div.shoppingDiv{
                 gap: 15px;
                 border-bottom: 2px solid #3B394D;
             }
+            .cartItem{
+                display: grid;
+                grid-template-columns: 25% 40% 25% 15%;
+                align-items: center;
+                padding: 10px;
+                border-bottom: 2px solid #17183b;
+                border-radius: 3px;
+                background-color: #fff;
+                
+                img{
+                    width: 100px;
+                    
+                }
+                i:hover{
+                  cursor: pointer;
+                
+            }
         }
     }
 
-  
+}
